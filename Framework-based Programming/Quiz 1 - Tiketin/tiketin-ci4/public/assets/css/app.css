@@ -1,0 +1,21 @@
+:root{--navy:#123B72;--blue:#2563EB;--amber:#F59E0B;--bg:#F1F5F9}
+body{background:#f8fafc;color:#172b4d;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.tiketin-nav{background:var(--navy);box-shadow:0 4px 16px #123b7220}
+.navbar-brand{letter-spacing:.08em}
+.hero{background:linear-gradient(120deg,#123B72,#2563EB);overflow:hidden}
+.hero-icon{font-size:10rem;color:#ffffff30}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.16em;color:#2563eb}
+.event-card{border-radius:1rem;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.event-card:hover{transform:translateY(-4px);box-shadow:0 1rem 2rem #123b7218!important}
+.event-placeholder{height:150px;background:linear-gradient(135deg,#dbeafe,#eff6ff);display:grid;place-items:center;color:#2563eb;font-size:3rem}
+.event-cover{height:260px;background:linear-gradient(135deg,#123B72,#60a5fa);display:grid;place-items:center;color:#ffffff80;font-size:6rem}
+.auth-wrap{max-width:480px}
+.stat-card{background:#fff;border:1px solid #e2e8f0;border-radius:1rem;padding:1.4rem;box-shadow:0 4px 18px #0f172a08}
+.stat-card span{display:block;color:#64748b;font-size:.9rem}
+.stat-card strong{display:block;font-size:2rem;color:#123b72;margin-top:.5rem}
+.ticket-option:last-child{border-bottom:0!important}
+.ticket-box{border:1px dashed #93c5fd;border-radius:.8rem;padding:1rem;background:#eff6ff}
+.card{border-radius:1rem}
+.form-control,.form-select{padding:.7rem .85rem}
+.btn-primary{background:#123b72;border-color:#123b72}
+.btn-primary:hover{background:#0d2d57;border-color:#0d2d57}

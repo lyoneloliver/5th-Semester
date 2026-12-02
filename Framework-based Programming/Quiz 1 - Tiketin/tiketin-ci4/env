@@ -1,0 +1,17 @@
+CI_ENVIRONMENT = development
+
+app.baseURL = 'http://localhost:8080/'
+# app.forceGlobalSecureRequests = false
+
+database.default.hostname = localhost
+database.default.database = tiketin
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+database.default.port = 3306
+
+# Set to a long random value for production.
+encryption.key =
+
+logger.threshold = 4

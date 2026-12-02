@@ -1,0 +1,5 @@
+<div class="d-flex justify-content-between align-items-center mb-4"><h1 class="h2 fw-bold">Pesanan Saya</h1><a href="/events" class="btn btn-primary">Cari Acara</a></div>
+<div class="card border-0 shadow-sm"><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Kode Booking</th><th>Tanggal</th><th>Total</th><th>Status</th><th></th></tr></thead><tbody>
+<?php foreach ($bookings as $booking): ?><tr><td class="fw-semibold"><?= esc($booking['booking_code']) ?></td><td><?= esc($booking['booking_date']) ?></td><td>Rp<?= number_format($booking['total_amount'],0,',','.') ?></td><td><span class="badge text-bg-<?= $booking['status']==='Paid'?'success':'warning' ?>"><?= esc($booking['status']) ?></span></td><td><a href="/customer/bookings/<?= $booking['id'] ?>" class="btn btn-sm btn-outline-primary">Detail</a></td></tr><?php endforeach; ?>
+<?php if (empty($bookings)): ?><tr><td colspan="5" class="text-center text-secondary py-4">Belum ada pesanan.</td></tr><?php endif; ?>
+</tbody></table></div></div>
