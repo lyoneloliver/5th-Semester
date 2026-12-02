@@ -1,8 +1,6 @@
 # Quiz 1 - TIKETIN
 
-**Nama:** Lyonel Oliver Dwiputra
-**NRP:** 5025241145
-**Kelas:** PBKK D
+
 
 TIKETIN adalah aplikasi web untuk mencari acara, memesan tiket, dan mengelola transaksi. Pengelola dapat mengatur acara dan kategori tiket, memverifikasi pembayaran simulasi, serta memeriksa tiket saat check-in.
 
@@ -92,7 +90,7 @@ Lihat status migration dengan `php spark migrate:status`. Hindari menghapus atau
 
 ## Menjalankan aplikasi di Windows
 
-Jalankan perintah dari folder **`Quiz 1 - Tiketin\tiketin-ci4`**:
+Jalankan perintah dari folder **`Quiz 1 - Tiketin`**:
 
 ```powershell
 composer install
@@ -115,14 +113,9 @@ php spark serve
 
 Buka `http://localhost:8080`. Pastikan service MySQL/MariaDB berjalan dan PHP CLI memiliki ekstensi `intl`, `mbstring`, dan `mysqli` atau `pdo_mysql`.
 
-## Akun demo
+## Akun pengembangan
 
-Seeder menyediakan:
-
-- **Admin:** `admin@tiketin.test`
-- **Password:** `password`
-
-Ganti password demo sebelum deployment. Registrasi publik hanya membuat akun customer. Jangan menyimpan kredensial produksi dalam README atau file yang di-commit.
+Seeder menyediakan akun administrator untuk pengujian lokal, tetapi kredensial tidak dicantumkan di dokumentasi. Ganti kredensial pengembangan sebelum deployment. Registrasi publik hanya membuat akun customer.
 
 ## Alur uji
 
@@ -158,7 +151,7 @@ Form yang mengubah data dilindungi CSRF. Route manajemen dibatasi filter role.
 
 ## Pengujian
 
-Jalankan dari folder `tiketin-ci4`:
+Jalankan dari folder `Quiz 1 - Tiketin`:
 
 ```powershell
 php spark routes
